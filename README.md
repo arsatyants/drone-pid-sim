@@ -14,5 +14,11 @@ Run in MATLAB (R2020b+):
 drone_pid_sim
 ```
 
+Or run the Python port (no MATLAB needed; `uv` installs numpy + matplotlib):
+
+```bash
+uv run drone_pid_sim.py
+```
+
 Model: 1.5 kg, Ixx=Iyy=0.02 kg·m², 250 mm arms, 8 N/motor, 40 ms motor lag, 500 Hz loop.
 D-term on gyro rate (no derivative kick), integrator clamped.
